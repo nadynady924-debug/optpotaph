@@ -322,11 +322,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
 <script>
     amo_forms_loaded(function () {
         amo_forms_params.onFormSubmit(function (params) {
-            if (params && params.status === 'success' && typeof window.ym === 'function') {
+            if (params &&
+                String(params.form_id) === '1762941' &&
+                params.status === 'success' &&
+                typeof window.ym === 'function') {
                 window.ym(114920713, 'reachGoal', 'lead_success');
+                console.log('METRIKA: lead_success');
             }
-        }, 1762941);
-    }, 1762941);
+        });
+    });
 </script>
 <!-- /Yandex Metrika amoCRM goal -->
 
